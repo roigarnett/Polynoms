@@ -1,0 +1,15 @@
+7(Ai^3) - 3(Ai^2*Aj) + 2(Ai*Aj*Ak) = 0
+7(Ai^5) + 15(Ai^4*Aj) + 10(Ai^3*Ai^2) - 30(Ai^2*Aj^2*Ak) + 8(Ai^2*Aj*Ak*Al) + 24(Ai*Aj*Ak*Al*Am) = 0
+7(Ai^6) + 26(Ai^5*Aj) - 151(Ai^4*Aj^2) - 318(Ai^4*Aj*Ak) + 172(Ai^3*Aj^3) - 68(Ai^3*Aj^2*Ak) + 200(Ai^3*Aj*Ak*Al) + 246(Ai^2*Aj^2*Ak^2) + 140(Ai^2*Aj^2*Ak*Al) - 296(Ai^2*Aj*Ak*Al*Am) - 464(Ai*Aj*Ak*Al*Am*An) = 0
+3(Ai^7) + 13(Ai^6*Aj) - (Ai^5*Aj^2) - 10(Ai^5*Aj*Ak) + 17(Ai^4*Aj^3) - 37(Ai^4*Aj^2*Ak) - 66(Ai^4*Aj*Ak*Al) + 36(Ai^3*Aj^3*Ak) + 14(Ai^3*Aj^2*Ak^2) + 28(Ai^3*Aj^2*Ak*Al) + 104(Ai^3*Aj*Ak*Al*Am) - 6(Ai^2*Aj^2*Ak^2*Al) + 4(Ai^2*Aj^2*Ak*Al*Am) - 200(Ai^2*Aj*Ak*Al*Am*An) + 368(Ai*Aj*Ak*Al*Am*An*Ao) = 0
+
+(same equations for B)
+
+and,
+sum(Ai) = sum(Bi)
+sum(Ai*Aj) = sum(Bi*Bj)
+sum(Ai*Aj*Ak) = sum(Bi*Bj*Bk)
+sum(Ai*Aj*Ak*Al) = sum(Bi*Bj*Bk*Bl)
+sum(Ai*Aj*Ak*Al*Am) = sum(Bi*Bj*Bk*Bl*Bm)
+sum(Ai*Aj*Ak*Al*Am*An) = sum(Bi*Bj*Bk*Bl*Bm*Bn)
+sum(Ai*Aj*Ak*Al*Am*An*Bo) = sum(Bi*Bj*Bk*Bl*Bm*Bn*Bo)
